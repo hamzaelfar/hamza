@@ -1,0 +1,16 @@
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+body{
+    background-color: aqua;
+}
+section{
+    border: 1px solid blueviolet; margin: 15px 15px; 
+    padding: 20px; 
+}
+nav{
+    display: flex; justify-content: space-between; align-items: center;
+}
+nav ul{gap: 3px;
+    display: flex; list-style: none; 
+}
